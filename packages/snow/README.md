@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/sahilxkhadka/wander-chats/main/docs/pictures/play.webp" width="1024" alt="Someone sweeps the snow on a chat box with the mouse, rolls it into three balls and stacks them into a snowman with a hat and scarf, throws a snowball at the greeting, and puts a fourth ball on him, so that he falls into a heap">
+<img src="https://raw.githubusercontent.com/sahilxkhadka/wander-chats/main/docs/pictures/play.webp" width="960" alt="Someone sweeps the snow on a chat box with the mouse, rolls it into three balls and stacks them into a snowman with a hat and a camera, throws a snowball at the greeting, and puts a fourth ball on him, so that he falls into a heap">
 
 # wander-snow
 

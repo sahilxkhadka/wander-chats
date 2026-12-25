@@ -6,11 +6,11 @@ export default {
   from: 'Nepal',
 
   // The address of the repository. The app only shows links to it once this is set.
-  source: '',
+  source: 'https://github.com/sahilxkhadka/wander-chats',
 
   // Set this to true once wander-snow and wander-chats are on npm. Until then the app says that
   // the code it hands out has to wait for that.
-  published: false,
+  published: true,
 
   // Shown on the home screen and by /projects. Pictures live in assets/, at about 800 by 420 pixels.
   projects: [
