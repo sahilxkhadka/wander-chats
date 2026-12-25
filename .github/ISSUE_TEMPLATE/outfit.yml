@@ -1,0 +1,32 @@
+name: An outfit
+description: You drew something for the snowman, or you would like to.
+title: "Outfit: "
+labels: [outfit]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What is it, and where is it from?
+      placeholder: Dhaka topi, the everyday cap of Nepal
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: The outfit
+      description: Type /outfit in the chat, press "Copy as a file" and paste it here. No drawing yet? Tell us what it looks like instead, and put in a photo you took yourself.
+      render: js
+  - type: textarea
+    id: picture
+    attributes:
+      label: A picture of him wearing it
+      description: Drop it here. Save under a /postcard makes a good one.
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Before you send it
+      options:
+        - label: I drew this myself, and it has no logos or characters that belong to someone else.
+          required: true
+        - label: It can be shared under the MIT license.
+          required: true

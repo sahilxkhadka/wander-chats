@@ -1,0 +1,17 @@
+name: An idea
+description: Something this project should be able to do.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Tell us what you want to do with it, not only what to build.
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to make it?
+      options:
+        - label: Yes, with a little help

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How do I draw an outfit?
+    url: https://github.com/sahilxkhadka/wander-chats/blob/main/docs/outfits.md
+    about: The guide, from the first shape to the pull request.
+  - name: Report a security problem
+    url: https://github.com/sahilxkhadka/wander-chats/security/advisories/new
+    about: Privately, please.

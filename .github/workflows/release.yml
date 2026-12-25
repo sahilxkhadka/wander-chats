@@ -1,0 +1,34 @@
+# Hands both packages to npm when a release is made on GitHub. There they wait for a maintainer
+# to approve them. No token is stored anywhere: npm knows this workflow. See docs/publishing.md.
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          registry-url: https://registry.npmjs.org
+      - run: npm ci
+      - name: Check that the tag and the packages agree
+        run: |
+          for name in snow chats; do
+            test "v$(node -p "JSON.parse(fs.readFileSync('packages/$name/package.json')).version")" = "$GITHUB_REF_NAME"
+          done
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:pages
+      - run: npm stage publish
+        working-directory: packages/snow
+      - run: npm stage publish
+        working-directory: packages/chats

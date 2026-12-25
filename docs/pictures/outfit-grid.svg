@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-300 -270 780 610" font-family="system-ui, sans-serif" font-size="17">
+  <rect x="-300" y="-270" width="780" height="610" rx="16" fill="#18204d"/>
+  <g stroke="#ffffff" stroke-opacity=".09">
+    <path d="M-200 -250V320M-100 -250V320M0 -250V320M100 -250V320M200 -250V320M-240 -200H240M-240 -100H240M-240 0H240M-240 100H240M-240 200H240M-240 300H240"/>
+  </g>
+  <circle cy="203" r="134" fill="#dcdee4"/>
+  <circle r="100" fill="#f7f7f8"/>
+  <g fill="#1d2136"><ellipse cx="-33" cy="-10" rx="11" ry="13"/><ellipse cx="33" cy="-10" rx="11" ry="13"/></g>
+  <path d="M-25 44Q0 65 25 43" fill="none" stroke="#1d2136" stroke-width="6" stroke-linecap="round"/>
+  <path d="M0 1C30 5 48 9 64 14C48 22 24 27 0 27A13 13 0 0 1 0 1Z" fill="#f07f1f"/>
+  <path d="M-88 44C-60 78 60 78 88 44C98 52 100 70 92 80C58 116 -58 116 -92 80C-100 70 -98 52 -88 44Z" fill="#b5283c" fill-opacity=".85"/>
+  <rect x="-170" y="-236" width="340" height="360" rx="4" fill="none" stroke="#ffd23f" stroke-width="2" stroke-dasharray="7 7"/>
+  <g stroke="#ffd23f" stroke-width="2" fill="none">
+    <path d="M100 0H262M100 -45H262M58 -100H262M92 72H262M-4 0H-222"/>
+  </g>
+  <circle r="4" fill="#d02c2c"/>
+  <g fill="#f1f3ff">
+    <text x="270" y="-95">top of the head, y −100</text>
+    <text x="270" y="-39">lower edge of a hat, y −45</text>
+    <text x="270" y="6">side of the head, x 100</text>
+    <text x="270" y="78">scarf</text>
+    <text x="-230" y="6" text-anchor="end">0,0</text>
+    <text x="180" y="-222" fill="#ffd23f">hats may use this box:</text>
+    <text x="180" y="-200" fill="#ffd23f">−170 to 170, −236 to 124</text>
+    <text x="0" y="240" text-anchor="middle" fill="#1d2136">chest: its own 0,0</text>
+    <text x="0" y="262" text-anchor="middle" fill="#1d2136">and radius 100</text>
+  </g>
+</svg>
