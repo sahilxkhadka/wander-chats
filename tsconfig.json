@@ -1,0 +1,13 @@
+{
+  // This only checks the type definitions that wander-snow ships. The code itself is JavaScript.
+  "compilerOptions": {
+    "noEmit": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "target": "es2023",
+    "module": "nodenext",
+    "lib": ["es2023", "dom", "dom.iterable"],
+    "types": []
+  },
+  "include": ["packages/snow/types", "packages/snow/test/types.tsx"]
+}

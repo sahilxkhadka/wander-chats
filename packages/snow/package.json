@@ -1,0 +1,35 @@
+{
+  "name": "wander-snow",
+  "version": "0.1.0",
+  "description": "Snow that settles on your page. People can roll it, throw it and build a snowman.",
+  "keywords": ["snow", "snowfall", "snowman", "winter", "christmas", "holiday", "canvas", "effect", "interactive", "physics", "react", "web-component"],
+  "license": "MIT",
+  "author": "Sahil Khadka (https://www.sahilkhadka.com.np)",
+  "homepage": "https://github.com/sahilxkhadka/wander-chats/tree/main/packages/snow#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahilxkhadka/wander-chats.git",
+    "directory": "packages/snow"
+  },
+  "bugs": "https://github.com/sahilxkhadka/wander-chats/issues",
+  "type": "module",
+  "sideEffects": ["./src/element.js", "./src/script.js", "./dist/*"],
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./element": { "types": "./types/element.d.ts", "default": "./src/element.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/react.js" },
+    "./script": "./dist/wander-snow.min.js",
+    "./package.json": "./package.json"
+  },
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/wander-snow.min.js",
+  "jsdelivr": "./dist/wander-snow.min.js",
+  "files": ["src", "dist", "types"],
+  "scripts": {
+    "prepack": "node ../../scripts/build.js"
+  },
+  "peerDependencies": { "react": ">=18" },
+  "peerDependenciesMeta": {
+    "react": { "optional": true }
+  }
+}

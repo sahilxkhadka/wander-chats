@@ -1,0 +1,29 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An outfit of your own</title>
+<link rel="stylesheet" href="examples.css">
+<main>
+  <h1>An outfit of your own</h1>
+  <div class="box" id="box"><b>He wears what you drew</b><span>Tap his head to try the others on.</span></div>
+  <p>The middle of his head is 0,0 and its radius is 100. Every layer is an SVG path. More in <code>docs/outfits.md</code>.</p>
+</main>
+
+<script type="importmap">{ "imports": { "wander-snow": "../packages/snow/src/index.js" } }</script>
+<script type="module">
+  import { defineOutfit, snow } from 'wander-snow';
+
+  defineOutfit({
+    id: 'party',
+    name: 'Party hat',
+    hat: [
+      { d: 'M-66 -72L0 -232L66 -72Q0 -44 -66 -72Z', fill: '#e8457a' },
+      { d: 'M-52 -106L38 -140L48 -116L-60 -86ZM-32 -154L14 -198L24 -174L-42 -130Z', fill: '#ffd166' },
+      { d: 'M0 -254a18 18 0 1 0 .1 0z', fill: '#ffd166' },
+    ],
+    scarf: { colors: ['#e8457a', '#ffd166', '#3bb3c4'], pattern: 'blocks' },
+    mittens: '#3bb3c4',
+  });
+
+  snow('#box', { start: 40, outfit: 'party', snowman: { at: 0.8, size: 130 } });
+</script>

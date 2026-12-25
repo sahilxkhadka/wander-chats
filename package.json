@@ -1,0 +1,31 @@
+{
+  "name": "wander-chats-project",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/build.js --serve",
+    "build": "node scripts/build.js",
+    "start": "npm run build && node packages/chats/bin/wander-chats.js",
+    "examples": "node scripts/examples.js",
+    "wardrobe": "node scripts/wardrobe.js",
+    "types": "tsc",
+    "test": "node --test \"packages/*/test/*.test.js\"",
+    "test:pages": "npm run build && node --test \"tests/*.test.js\"",
+    "release": "node scripts/release.js"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.63.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2"
+  }
+}

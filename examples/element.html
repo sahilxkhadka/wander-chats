@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A custom element</title>
+<link rel="stylesheet" href="examples.css">
+<main>
+  <h1>Build a snowman</h1>
+  <wander-snow amount="0.8" start="40" depth="22" palette="dawn">
+    <div class="box"><b>Stack the balls</b><span id="count">Nobody here yet.</span></div>
+  </wander-snow>
+  <div class="row">
+    <button id="help">Build one for me</button>
+    <button id="storm">Storm</button>
+  </div>
+</main>
+
+<!-- With a bundler: import 'wander-snow/element' -->
+<script type="module">
+  import '../packages/snow/src/element.js';
+
+  const weather = document.querySelector('wander-snow');
+  const say = text => { document.querySelector('#count').textContent = text; };
+  weather.addEventListener('snowman', ({ detail }) => say(detail.balls === 2 ? 'He has a face. One more ball, and he gets dressed.' : `There he is, in his ${detail.outfit.name.toLowerCase()}.`));
+  weather.addEventListener('collapse', ({ detail }) => detail.replaced || say('That was one ball too many.'));
+  document.querySelector('#help').onclick = () => weather.snow.buildSnowman();
+  document.querySelector('#storm').onclick = () => weather.snow.storm(6);
+</script>

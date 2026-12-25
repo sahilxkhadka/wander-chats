@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Lab</title>
+<style>
+  body { margin: 0; background: #182430; color: #fff; font: 16px/1.5 sans-serif }
+  #box { position: absolute; left: 100px; top: 300px; width: 600px; height: 90px; border-radius: 16px; background: #2b3b4a }
+  #target { position: absolute; left: 640px; top: 40px; width: 120px; height: 60px; background: #456 }
+</style>
+<div id="target">Hit me</div>
+<div id="box"></div>
+<script type="module">
+  // A page whose clock is turned by hand, so that every run is the same.
+  import * as wander from '../packages/snow/src/index.js';
+  let seed = 7;
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  window.wander = wander;
+  window.heard = [];
+  window.begin = options => {
+    window.weather = wander.snow('#box', { manual: true, random, start: 40, targets: '#target', ...options });
+    for (const type of ['snowman', 'collapse', 'scoop', 'throw', 'hit', 'burst', 'tap', 'storm', 'calm']) weather.on(type, () => heard.push(type));
+    return true;
+  };
+  window.run = seconds => {
+    for (let i = 0; i < seconds * 60; i++) weather.tick(1 / 60);
+    return weather.stats;
+  };
+  window.lab = true;
+</script>
