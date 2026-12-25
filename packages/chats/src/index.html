@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wander Chats</title>
+<meta name="description" content="A chat page with real snow on the message box, and commands that answer with things to play with.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#0b1133">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<canvas id="peaks" aria-hidden="true"></canvas>
+
+<header id="top">
+  <button type="button" class="ib" id="open-side" aria-label="Open sidebar" aria-expanded="false"></button>
+  <button type="button" id="brand" title="Start page"></button>
+  <h1 id="title"></h1>
+  <button type="button" class="ib" id="snow-button" aria-label="Snow" aria-haspopup="dialog" title="Snow"></button>
+  <button type="button" class="ib" id="secret" aria-label="Off the record" aria-pressed="false" title="Off the record: this chat is not kept"></button>
+</header>
+
+<main id="page">
+  <div id="log"><div id="messages" class="col" role="log" aria-label="Conversation"></div></div>
+  <div id="dock" class="col">
+    <div id="hello"></div>
+    <button type="button" class="ib" id="to-end" aria-label="Go to the newest message" hidden></button>
+    <form id="composer" autocomplete="off">
+      <button type="button" class="ib" id="open-commands" aria-label="Commands" title="Commands"></button>
+      <textarea id="message" rows="1" role="combobox" aria-label="Message" aria-autocomplete="list" aria-controls="slash" aria-expanded="false"></textarea>
+      <button type="submit" class="ib" id="send" aria-label="Send" disabled></button>
+    </form>
+    <div id="starters" class="chips"></div>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="cards"></div>
+    </section>
+    <footer id="links"></footer>
+  </div>
+</main>
+
+<div id="slash" role="listbox" aria-label="Commands" hidden></div>
+<div id="scrim" hidden></div>
+<aside id="side" aria-label="Chats" inert>
+  <div class="side-top"><button type="button" class="ib" id="close-side" aria-label="Close sidebar"></button></div>
+  <button type="button" class="side-row strong" id="new-chat"></button>
+  <div id="side-frozen"></div>
+  <div id="side-chats"></div>
+</aside>
+
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

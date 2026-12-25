@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Preview</title>
+</head>
+<body>
+<script>
+  // Snippets are shown the way you would paste them, with the address of the published package.
+  // Here they run with the copy of the snow that comes along, because a preview cannot load files of the page.
+  addEventListener('message', function (event) {
+    if (event.source !== parent || typeof event.data?.run !== 'string') return;
+    var snow = URL.createObjectURL(new Blob([event.data.snow], { type: 'text/javascript' }));
+    var code = event.data.run.replace(/https:\/\/cdn\.jsdelivr\.net\/npm\/wander-snow(?:@[\w.^~-]+)?(?=["'])/g, snow);
+    document.open();
+    document.write(code);
+    document.close();
+  });
+</script>
+</body>
+</html>

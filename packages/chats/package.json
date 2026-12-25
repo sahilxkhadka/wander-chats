@@ -1,0 +1,27 @@
+{
+  "name": "wander-chats",
+  "version": "0.1.0",
+  "description": "A chat page with real snow on the message box, and commands that answer with things to play with.",
+  "keywords": ["chat", "snow", "snowman", "slash-commands", "winter", "fun"],
+  "license": "MIT",
+  "author": "Sahil Khadka (https://www.sahilkhadka.com.np)",
+  "homepage": "https://github.com/sahilxkhadka/wander-chats/tree/main/packages/chats#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahilxkhadka/wander-chats.git",
+    "directory": "packages/chats"
+  },
+  "bugs": "https://github.com/sahilxkhadka/wander-chats/issues",
+  "type": "module",
+  "bin": { "wander-chats": "bin/wander-chats.js" },
+  "files": ["bin", "dist", "server.js"],
+  "scripts": {
+    "prepack": "node ../../scripts/build.js"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": {
+    "@fontsource-variable/baloo-2": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "wander-snow": "*"
+  }
+}
