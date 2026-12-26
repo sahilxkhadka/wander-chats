@@ -31,9 +31,14 @@ There is no token to store anywhere. A new entry expires if nothing is published
 
 **4. Switch on what the project uses on GitHub.** In the repository's settings:
 
-- Pages: set the source to GitHub Actions. The chat then lives at `https://sahilxkhadka.github.io/wander-chats/`.
 - Advanced Security: private vulnerability reporting, which [SECURITY.md](../SECURITY.md) points to.
 - General: Discussions, if you want a place for questions and photos of snowmen.
+
+## The website
+
+The chat is hosted on [Vercel](https://vercel.com). [Import the repository](https://vercel.com/new/import?s=https://github.com/sahilxkhadka/wander-chats) and press Deploy: `vercel.json` holds every setting, and there are no environment variables. After that, each push to `main` updates the website, and each pull request gets a preview of its own.
+
+`vercel.json` sends the same security headers as `packages/chats/server.js`. A test makes sure that they stay the same.
 
 ## Every release after that
 

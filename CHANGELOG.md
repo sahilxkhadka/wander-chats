@@ -2,6 +2,10 @@
 
 Both packages share one version number. We follow [semantic versioning](https://semver.org).
 
+## Not released yet
+
+- The website can be hosted on Vercel without any setup
+
 ## 0.1.0 (2026-12-26)
 
 The first snow.

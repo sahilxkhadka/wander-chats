@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
@@ -39,4 +39,13 @@ test('the page may only load its own files, and code that people try out is lock
   assert.match(await rules('/'), /default-src 'self'/);
   assert.doesNotMatch(await rules('/'), /https?:|unsafe/);
   assert.equal(await rules('/runner.html'), 'sandbox allow-scripts');
+});
+
+test('the website on Vercel follows the same rules', async () => {
+  const { headers } = JSON.parse(await readFile(new URL('../../../vercel.json', import.meta.url), 'utf8'));
+  const sent = new Map(headers.map(rule => [rule.source, rule.headers]));
+  for (const path of ['/', '/index.html', '/runner.html']) {
+    const here = (await fetch(app.url + path)).headers;
+    for (const { key, value } of [...sent.get('/(.*)'), ...sent.get(path)]) assert.equal(value, here.get(key), `${key} of ${path}`);
+  }
 });
