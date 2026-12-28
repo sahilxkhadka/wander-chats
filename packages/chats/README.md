@@ -2,6 +2,8 @@
 
 A chat page with real snow on the message box, and `/` commands that answer with things to play with.
 
+**[Try it at wander-chats.vercel.app](https://wander-chats.vercel.app)**, or run it on your own computer:
+
 ```sh
 npx wander-chats
 ```
