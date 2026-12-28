@@ -42,7 +42,7 @@ test('the page may only load its own files, and code that people try out is lock
 });
 
 test('the website on Vercel follows the same rules', async () => {
-  const { headers } = JSON.parse(await readFile(new URL('../../../vercel.json', import.meta.url), 'utf8'));
+  const { headers } = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
   const sent = new Map(headers.map(rule => [rule.source, rule.headers]));
   for (const path of ['/', '/index.html', '/runner.html']) {
     const here = (await fetch(app.url + path)).headers;

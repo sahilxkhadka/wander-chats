@@ -18,7 +18,7 @@ Nowhere. Your chats are kept in your browser, and the page sends nothing to anyo
 
 ## Put it online
 
-`dist/` is a folder of plain files. Any static host can serve it, and everything works there. On Vercel, import your fork and press Deploy: the settings are in `vercel.json`.
+`dist/` is a folder of plain files. Any static host can serve it, and everything works there. On Vercel, import your fork, choose `packages/chats` as the Root Directory and press Deploy. The other settings are in `vercel.json`.
 
 ## Make it yours
 
