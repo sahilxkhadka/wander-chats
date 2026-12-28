@@ -4,6 +4,7 @@ Both packages share one version number. We follow [semantic versioning](https://
 
 ## Not released yet
 
+- Links to the website show a picture, a title and a description
 - The website can be hosted on Vercel without any setup
 
 ## 0.1.0 (2026-12-26)

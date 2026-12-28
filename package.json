@@ -14,6 +14,7 @@
     "start": "npm run build && node packages/chats/bin/wander-chats.js",
     "examples": "node scripts/examples.js",
     "wardrobe": "node scripts/wardrobe.js",
+    "card": "node scripts/card.js",
     "types": "tsc",
     "test": "node --test \"packages/*/test/*.test.js\"",
     "test:pages": "npm run build && node --test \"tests/*.test.js\"",

@@ -29,6 +29,7 @@ Fork the [project](https://github.com/sahilxkhadka/wander-chats), then change th
 | File | What is in it |
 | --- | --- |
 | `src/site.js` | the name, greetings, projects and links |
+| `src/index.html` | the title, description and address for link previews |
 | `src/style.css` | colors, fonts and the three skies, at the top |
 | `src/icon.svg`, `mark` in `src/icons.js` | the logo, on the browser tab and on the page |
 | `src/talk.js` | what the snowman says |

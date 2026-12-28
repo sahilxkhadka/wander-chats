@@ -82,6 +82,7 @@ npm run dev
 | `npm run dev` | shows the chat at localhost:5173 and rebuilds while you work |
 | `npm run examples` | shows the example pages at localhost:5174 |
 | `npm start` | builds the chat and opens it, the way `npx wander-chats` does |
+| `npm run card` | draws the picture for link previews again |
 | `npm test` | tests the code |
 | `npm run test:pages` | tests both packages in a real browser |
 | `npm run types` | checks the type definitions |
