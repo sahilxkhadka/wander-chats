@@ -6,7 +6,7 @@ Snow that settles on your page, and that people can play with. Sweep it aside wi
 
 There is no AI in here and no account. It is free, it is open source, and it is for fun.
 
-**[Try it at wander-chats.vercel.app](https://wander-chats.vercel.app)**
+**[Try it at chat.wanderpx.com](https://chat.wanderpx.com)**
 
 <img src="docs/pictures/play.webp" width="960" alt="Someone sweeps the snow on a chat box with the mouse, rolls it into three balls and stacks them into a snowman with a hat and a camera, throws a snowball at the greeting, and puts a fourth ball on him, so that he falls into a heap">
 

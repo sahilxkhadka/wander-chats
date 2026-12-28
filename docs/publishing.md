@@ -36,7 +36,7 @@ There is no token to store anywhere. A new entry expires if nothing is published
 
 ## The website
 
-The chat lives at [wander-chats.vercel.app](https://wander-chats.vercel.app), on [Vercel](https://vercel.com). [Import the repository](https://vercel.com/new/import?s=https://github.com/sahilxkhadka/wander-chats) with `packages/chats` as the Root Directory, and press Deploy. `packages/chats/vercel.json` holds every other setting, and there are no environment variables. After that, each push to `main` updates the website, and each pull request gets a preview of its own.
+The chat lives at [chat.wanderpx.com](https://chat.wanderpx.com), on [Vercel](https://vercel.com). [Import the repository](https://vercel.com/new/import?s=https://github.com/sahilxkhadka/wander-chats) with `packages/chats` as the Root Directory, and press Deploy. `packages/chats/vercel.json` holds every other setting, and there are no environment variables. After that, each push to `main` updates the website, and each pull request gets a preview of its own.
 
 That file sends the same security headers as `packages/chats/server.js`. A test makes sure that they stay the same.
 
